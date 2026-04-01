@@ -1,0 +1,55 @@
+{
+  "info": {
+    "name": "Spring Kafka Pratica",
+    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json"
+  },
+  "item": [
+    {
+      "name": "Enviar mensagem",
+      "request": {
+        "method": "POST",
+        "header": [
+          {
+            "key": "Content-Type",
+            "value": "application/json"
+          }
+        ],
+        "body": {
+          "mode": "raw",
+          "raw": "{\n  \"message\": \"Olá Kafka!\"\n}"
+        },
+        "url": {
+          "raw": "http://localhost:8080/api/messages",
+          "protocol": "http",
+          "host": [
+            "localhost"
+          ],
+          "port": "8080",
+          "path": [
+            "api",
+            "messages"
+          ]
+        }
+      }
+    },
+    {
+      "name": "Buscar última consumida",
+      "request": {
+        "method": "GET",
+        "url": {
+          "raw": "http://localhost:8080/api/messages/last-consumed",
+          "protocol": "http",
+          "host": [
+            "localhost"
+          ],
+          "port": "8080",
+          "path": [
+            "api",
+            "messages",
+            "last-consumed"
+          ]
+        }
+      }
+    }
+  ]
+}
